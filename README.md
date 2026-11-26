@@ -1,7 +1,7 @@
 # Hi, I'm Meas👋
 A Computer Science student at <a href="https://psbuinternational.com/">Preah Sihamoniraja Buddhist University</a>, Cambodia.
 <br><br>
-👨‍💻 Software Engineer, Backend Developer, System Architect
+👨‍💻 Software Engineer, Backend Developer
 ## 💫 About Me
 I am passionate about building scalable, secure, and high-performance systems.
 My main focus is on Software Engineering, backend architecture, and performance analysis.
@@ -48,10 +48,12 @@ I enjoy solving complex problems, designing structured systems, and writing clea
     src="https://github-readme-stats.vercel.app/api?username=DorkMeas&show_icons=true&hide_border=true&bg_color=0d1117&title_color=64ceea&text_color=c9d1d9&icon_color=64ceea&ring_color=64ceea&rank_icon=github"
     width="49%"
     height="195px"
+    alt="GitHub Stats"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=DorkMeas&layout=compact&hide_border=true&bg_color=0d1117&title_color=64ceea&text_color=c9d1d9&langs_count=8"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=64CEEA&center=true&vCenter=true&width=450&height=195&lines=Software+Engineer;Backend+Developer;System+Architect;Building+Scalable+Systems;Designing+Secure+APIs"
     width="49%"
     height="195px"
+    alt="Typing Animation"
   />
 </p>
