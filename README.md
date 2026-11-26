@@ -57,3 +57,9 @@ I enjoy solving complex problems, designing structured systems, and writing clea
     alt="Typing Animation"
   />
 </p>
+<p align="right">
+  <img
+    src="https://komarev.com/ghpvc/?username=DorkMeas&abbreviated=true"
+    alt="Profile Views"
+  />
+</p>
