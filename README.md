@@ -18,7 +18,6 @@ I enjoy solving complex problems, designing structured systems, and writing clea
 ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=flat&logo=vuedotjs&logoColor=%234FC08D)
 ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=flat&logo=nestjs&logoColor=white)
 ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=flat&logo=laravel&logoColor=white)
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=flat&logo=django&logoColor=white)
 ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=flat&logo=spring&logoColor=white)
 
 ### 🗂️ Database & ORM
@@ -32,8 +31,6 @@ I enjoy solving complex problems, designing structured systems, and writing clea
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=flat&logo=kubernetes&logoColor=white)
-![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=flat&logo=nginx&logoColor=white)
 
 ## 🎯 Current Focus
 + Microservices Architecture
@@ -46,11 +43,6 @@ I enjoy solving complex problems, designing structured systems, and writing clea
     <img src="https://fabianocouto-activity-graph.vercel.app/graph?username=DorkMeas&bg_color=0d1117&color=64ceea&line=64ceea&point=ffffff&area=true&area_color=64ceea&hide_border=true&radius=10" width="100%"/>
 </p>
 
-<p align="center">
+<p align="right">
     <img height="180em"src="https://github-readme-streak-stats.herokuapp.com/?user=DorkMeas&background=0d1117&border=64ceea&stroke=64ceea&ring=64ceea&fire=64ceea&currStreakNum=64ceea&sideNums=64ceea&currStreakLabel=64ceea&sideLabels=64ceea&dates=64ceea&border_radius=10" />
-</p>
-
-<p align="center">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=DorkMeas&cache_seconds=7200&layout=compact&title_color=64ceea&text_color=64ceea&icon_color=64ceea&bg_color=0d1117&border_color=64ceea&border_radius=10" />
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=DorkMeas&langs_count=8&layout=compact&hide=java&title_color=64ceea&text_color=64ceea&icon_color=64ceea&bg_color=0d1117&border_color=64ceea&border_radius=10" />
 </p>
