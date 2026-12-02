@@ -40,12 +40,12 @@ I enjoy solving complex problems, designing structured systems, and writing clea
 
 ## 🏃‍♂️‍➡️ Activity Graph
 <p align="center">
-    <img src="https://fabianocouto-activity-graph.vercel.app/graph?username=DorkMeas&bg_color=0d1117&color=64ceea&line=64ceea&point=ffffff&area=true&area_color=64ceea&hide_border=true&radius=0" width="100%"/>
+    <img src="https://fabianocouto-activity-graph.vercel.app/graph?username=DorkMeas&bg_color=0d1117&color=64ceea&line=64ceea&point=ffffff&area=true&area_color=64ceea&hide_border=true" width="100%"/>
 </p>
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=DorkMeas&show_icons=true&hide_border=true&bg_color=0d1117&title_color=64ceea&text_color=c9d1d9&icon_color=64ceea&ring_color=64ceea&rank_icon=github"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=DorkMeas&background=0d1117&border=64ceea&stroke=64ceea&ring=64ceea&fire=64ceea&currStreakNum=64ceea&sideNums=64ceea&currStreakLabel=64ceea&sideLabels=64ceea&dates=64ceea&hide_border=true"
     width="49%"
     height="195px"
     alt="GitHub Stats"
